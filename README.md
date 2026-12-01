@@ -30,27 +30,27 @@ To design and develop a Hospital Management System using software engineering pr
 
 **1. USE CASE DIAGRAM:**
 
-(Upload Use Case Diagram)
+<img width="956" height="643" alt="image" src="https://github.com/user-attachments/assets/1bcec00d-764c-4cf7-ac4a-8f61cf08f22d" />
 
 **2. CLASS DIAGRAM:**
 
-(Upload Class Diagram)
+<img width="670" height="547" alt="image" src="https://github.com/user-attachments/assets/18efdd9f-24a9-4c57-a51b-c2d53e5abc84" />
 
 **3. SEQUENCE DIAGRAM:**
 
-(Upload Sequence Diagram)
+<img width="632" height="723" alt="image" src="https://github.com/user-attachments/assets/77c8adfd-06a7-4196-8eeb-96351c5b1307" />
 
 **4. ACTIVITY DIAGRAM:**
 
-(Upload Activity Diagram)
+<img width="498" height="676" alt="image" src="https://github.com/user-attachments/assets/34fa4fb7-4e2a-4a16-8801-3aa5b0d416aa" />
 
 **5. COMMUNICATION DIAGRAM:**
 
-(Upload Communication Diagram)
+<img width="523" height="550" alt="image" src="https://github.com/user-attachments/assets/5eec8664-0730-433f-a9c7-adcfbd1917ce" />
 
 **6. PACKAGE DIAGRAM:**
 
-(Upload Package Diagram)
+<img width="396" height="295" alt="image" src="https://github.com/user-attachments/assets/9f5789d8-7b6c-4df5-a828-2541b7fab8ec" />
 
 ## RESULT:
 
